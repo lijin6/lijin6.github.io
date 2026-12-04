@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import React, { useEfcaofect, useLayoutEffect, useRef, useState } from 'react';
 import brandMark from '../../assets/favicon.svg';
 import avatar from '../media/github-avatar.png';
 import Icon from './components/Icon';
@@ -99,7 +99,7 @@ export default function App() {
         <aside className="profile" aria-label={t('个人资料', 'Profile')}>
           <a className="profile-photo" href={github} aria-label={t("Tensorboy 的 GitHub", "Tensorboy on GitHub")}><img src={avatar} alt="" width="88" height="88" /></a>
           <p className="profile-name">Tensorboy</p>
-          <p className="affiliation">{t('海南师范大学 · 人工智能方向', 'Hainan Normal University · Artificial Intelligence')}</p>
+          <p className="affiliation">{t('人工智能方向', 'Artificial Intelligence')}</p>
           <p className="research-interests">
             <strong>{t('研究领域', 'Research interests')}</strong>
             <span>{t('计算机视觉与遥感', 'Computer vision & remote sensing')}</span>
